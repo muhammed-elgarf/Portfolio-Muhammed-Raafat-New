@@ -1,0 +1,7 @@
+{
+  // Serve the Vite production build when using the VS Code Live Server extension.
+  // Run the Build Portfolio task before clicking Go Live.
+  "liveServer.settings.root": "/dist",
+  "liveServer.settings.port": 5500,
+  "liveServer.settings.file": "index.html"
+}
