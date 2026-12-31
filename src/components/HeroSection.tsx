@@ -88,7 +88,7 @@ export function HeroSection() {
               transition={{ duration: 0.6, delay: 0.14, ease: [0.16, 1, 0.3, 1] }}
               className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-xl font-semibold tracking-tight text-[#E5E7EB]/90 sm:text-2xl"
             >
-              <span>Software Testing</span>
+              <span>Software QA &amp; Automation</span>
               <span aria-hidden="true" className="font-normal text-white/25">
                 |
               </span>
@@ -105,7 +105,7 @@ export function HeroSection() {
               transition={{ duration: 0.6, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
               className="mt-3 max-w-2xl text-lg font-medium leading-snug text-[#60A5FA] sm:text-xl"
             >
-              Technology, Creativity &amp; Intelligent Solutions.
+              Turning Ideas into Quality, Growth &amp; Innovation
             </motion.p>
 
             <motion.p
@@ -114,10 +114,9 @@ export function HeroSection() {
               transition={{ duration: 0.6, delay: 0.26, ease: [0.16, 1, 0.3, 1] }}
               className="mt-5 max-w-xl text-[15px] leading-relaxed text-[#A1A1AA] sm:text-base"
             >
-              Computer Science graduate with practical experience in Software Testing and real-world
-              testing projects, alongside experience in Digital Marketing and working with
-              Artificial Intelligence technologies. Combining technical knowledge, marketing
-              creativity, and AI-driven innovation to create effective digital solutions.
+              I bring a quality-driven mindset to software testing, a strategic approach to digital
+              marketing, and a strong interest in AI-powered innovation. My focus is on solving
+              problems, improving processes, and creating meaningful digital experiences.
             </motion.p>
 
             {/* Action Buttons */}
@@ -129,7 +128,7 @@ export function HeroSection() {
             >
               <a
                 href="#projects"
-                className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-[#E5E7EB] px-6 py-2.5 text-sm font-semibold text-[#08090B] transition-all duration-200 hover:-translate-y-0.5 hover:bg-white whitespace-nowrap shrink-0"
+                className="inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-full bg-[#E5E7EB] px-6 py-2.5 text-sm font-semibold text-[#08090B] transition-all duration-200 hover:-translate-y-0.5 hover:bg-white"
               >
                 <span>Explore My Projects</span>
                 <ArrowDownRight className="h-4 w-4" aria-hidden="true" />
@@ -138,7 +137,7 @@ export function HeroSection() {
               <a
                 href={ASSETS.cvPdf}
                 download={ASSETS.cvDownloadName}
-                className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-white/15 bg-[#15171A] px-5 py-2.5 text-sm font-medium text-[#E5E7EB] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#60A5FA]/50 hover:text-white whitespace-nowrap shrink-0"
+                className="inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-full border border-white/15 bg-[#15171A] px-5 py-2.5 text-sm font-medium text-[#E5E7EB] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#60A5FA]/50 hover:text-white"
               >
                 <Download className="h-4 w-4 text-[#60A5FA]" aria-hidden="true" />
                 <span>Download My CV</span>
@@ -146,7 +145,7 @@ export function HeroSection() {
 
               <a
                 href="#contact"
-                className="inline-flex min-h-[44px] items-center px-3 py-2.5 text-sm font-medium text-[#A1A1AA] transition-colors hover:text-[#E5E7EB] whitespace-nowrap shrink-0"
+                className="inline-flex min-h-[44px] shrink-0 items-center whitespace-nowrap px-3 py-2.5 text-sm font-medium text-[#A1A1AA] transition-colors hover:text-[#E5E7EB]"
               >
                 Contact Me
               </a>
@@ -214,7 +213,7 @@ export function HeroSection() {
         >
           <div>
             <p className="text-2xl font-bold text-[#E5E7EB] tabular-nums">6</p>
-            <p className="mt-1 text-xs text-[#858B98]">End-to-End QA & Automation Projects</p>
+            <p className="mt-1 text-xs text-[#858B98]">End-to-End QA &amp; Automation Projects</p>
           </div>
           <div>
             <p className="text-2xl font-bold text-[#E5E7EB] tabular-nums">26</p>
@@ -222,7 +221,7 @@ export function HeroSection() {
           </div>
           <div>
             <p className="text-2xl font-bold text-[#E5E7EB] tabular-nums">13</p>
-            <p className="mt-1 text-xs text-[#858B98]">Verified Certificates & Diploma</p>
+            <p className="mt-1 text-xs text-[#858B98]">Verified Certificates &amp; Diploma</p>
           </div>
           <div>
             <p className="text-2xl font-bold text-[#E5E7EB] tabular-nums">B.Sc.</p>
